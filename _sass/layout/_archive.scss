@@ -243,3 +243,89 @@
     }
   }
 }
+
+/*
+   Publications list
+   ========================================================================== */
+
+.pub-item {
+  margin-bottom: 2.5em;
+  padding-bottom: 2em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &--has-image {
+    display: flex;
+    gap: 1.5em;
+    align-items: flex-start;
+
+    @media (max-width: 700px) {
+      flex-direction: column;
+    }
+  }
+}
+
+.pub-item__image {
+  flex: 0 0 34%;
+  max-width: 34%;
+
+  @media (max-width: 700px) {
+    flex-basis: auto;
+    max-width: 100%;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: 4px;
+    background: #fff;
+  }
+}
+
+.pub-item__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pub-item__title {
+  margin-top: 0;
+  margin-bottom: 0.4em;
+  font-size: $type-size-4;
+}
+
+.pub-item__authors,
+.pub-item__venue {
+  margin: 0 0 0.3em;
+  font-size: $type-size-6;
+}
+
+.pub-item__excerpt p {
+  margin: 0.6em 0;
+  font-size: $type-size-6;
+}
+
+.pub-links {
+  margin: 0.5em 0 0;
+  font-size: $type-size-6;
+
+  a {
+    margin-right: 1em;
+    white-space: nowrap;
+  }
+}
+
+.pub-figure {
+  margin: 1em 0 1.5em;
+
+  img {
+    display: block;
+    max-width: 100%;
+    max-height: 420px;
+    margin: 0 auto;
+    border-radius: 4px;
+    background: #fff;
+  }
+}

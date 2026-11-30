@@ -156,6 +156,10 @@
   img {
     max-width: 175px;
     border-radius: 50%;
+    // crop non-square photos to a circle instead of an oval
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
 
     @include breakpoint($large) {
       padding: 5px;
@@ -305,6 +309,12 @@
 
   li {
     white-space: nowrap;
+  }
+
+  // Obfuscated email shown as plain text; allow it to wrap
+  li.author__email-text {
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   a {

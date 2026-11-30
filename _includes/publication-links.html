@@ -1,0 +1,9 @@
+{% comment %} Links row for a publication. Pass pub=post or pub=page. {% endcomment %}
+{% assign pub = include.pub %}
+{% if pub.paperurl or pub.projecturl or pub.codeurl %}
+<p class="pub-links">
+  {% if pub.paperurl %}<a href="{{ pub.paperurl }}"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> Paper</a>{% endif %}
+  {% if pub.projecturl %}<a href="{{ pub.projecturl }}"><i class="fas fa-fw fa-globe" aria-hidden="true"></i> Project page</a>{% endif %}
+  {% if pub.codeurl %}<a href="{{ pub.codeurl }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+</p>
+{% endif %}

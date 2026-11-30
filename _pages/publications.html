@@ -5,4 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-Coming soon :)
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% for pub in pubs %}
+  {% include publication-item.html pub=pub %}
+{% endfor %}

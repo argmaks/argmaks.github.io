@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Maksymilian Wolski"
 title_separator          : "-"
 name                     : &name "Maksymilian Wolski"
-description              : &description "PhD student in Computer Science at the University of Cambridge, working on multi-robot systems, deep reinforcement learning, and foundation models."
+description              : &description "PhD student in Computer Science at the University of Cambridge, working on teams of robots controlled by foundation models."
 url                      : https://argmaks.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -30,12 +30,13 @@ author:
   location         : "Cambridge, UK"
   employer         : "University of Cambridge"
   uri              : # URL
-  email            : # URL
+  email            : # URL (left empty: it renders a raw mailto link)
+  email_text       : "mw2021 [at] cst [dot] cam [dot] ac [dot] uk"
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # URL
+  googlescholar    : "https://scholar.google.com/citations?user=pM_CT04AAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
@@ -84,12 +85,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
+  workshops:
+    title: 'Workshop Papers'
+  preprints:
+    title: 'Preprints'
   manuscripts:
-    title: 'Journal Articles'    
-  conferences:
-    title: 'Conference Papers'
+    title: 'Unpublished Manuscripts'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
@@ -246,7 +247,7 @@ defaults:
       author_profile: true
       read_time: true
       comments: true
-      share: true
+      share: false
       related: true
   # _pages
   - scope:
@@ -262,7 +263,7 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
+      share: false
       comments: true
   # _publications
   - scope:
@@ -271,7 +272,7 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
+      share: false
       comments: true
   # _portfolio
   - scope:
@@ -280,7 +281,7 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
+      share: false
       comment: true
   # _talks
   - scope:
@@ -289,7 +290,7 @@ defaults:
     values:
       layout: talk
       author_profile: true
-      share: true
+      share: false
 
 
 # Sass/SCSS

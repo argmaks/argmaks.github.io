@@ -1,0 +1,16 @@
+{% include base_path %}
+{% assign pub = include.pub %}
+<article class="pub-item{% if pub.image %} pub-item--has-image{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+  {% if pub.image %}
+    <a class="pub-item__image" href="{{ base_path }}{{ pub.url }}">
+      <img src="{{ pub.image | prepend: base_path }}" alt="{{ pub.image_alt | default: pub.title }}" loading="lazy">
+    </a>
+  {% endif %}
+  <div class="pub-item__body">
+    <h2 class="pub-item__title" itemprop="headline"><a href="{{ base_path }}{{ pub.url }}" rel="permalink">{{ pub.title }}</a></h2>
+    {% if pub.authors %}<p class="pub-item__authors">{{ pub.authors | replace: "Maksymilian Wolski", "<strong>Maksymilian Wolski</strong>" }}</p>{% endif %}
+    <p class="pub-item__venue"><i>{{ pub.venue }}</i>, {{ pub.date | date: "%Y" }}</p>
+    {% if pub.excerpt %}<div class="pub-item__excerpt" itemprop="description">{{ pub.excerpt | markdownify }}</div>{% endif %}
+    {% include publication-links.html pub=pub %}
+  </div>
+</article>
